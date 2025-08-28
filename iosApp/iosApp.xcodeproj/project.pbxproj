@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		2AB26A482E60A14E005B644D /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2AB26A472E60A14E005B644D /* FirebaseCore */; };
 		2AB26A4A2E60A14E005B644D /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 2AB26A492E60A14E005B644D /* FirebaseFirestore */; };
+		2AB26A4C2E60BB31005B644D /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 2AB26A4B2E60BB31005B644D /* FirebaseFunctions */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -46,6 +47,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2AB26A4C2E60BB31005B644D /* FirebaseFunctions in Frameworks */,
 				2AB26A482E60A14E005B644D /* FirebaseCore in Frameworks */,
 				2AB26A4A2E60A14E005B644D /* FirebaseFirestore in Frameworks */,
 			);
@@ -94,6 +96,7 @@
 			packageProductDependencies = (
 				2AB26A472E60A14E005B644D /* FirebaseCore */,
 				2AB26A492E60A14E005B644D /* FirebaseFirestore */,
+				2AB26A4B2E60BB31005B644D /* FirebaseFunctions */,
 			);
 			productName = iosApp;
 			productReference = B9DA97B12DC1472C00A4DA20 /* FirebaseDemo.app */;
@@ -408,6 +411,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 2AB26A462E60A14E005B644D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
+		};
+		2AB26A4B2E60BB31005B644D /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2AB26A462E60A14E005B644D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

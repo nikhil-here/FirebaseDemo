@@ -14,7 +14,7 @@ junit = "4.13.2"
 kotlin = "2.2.0"
 firebaseBom = "33.1.1"
 googleServices = "4.4.3"
-gitLive = "1.13.0"
+gitLive = "2.1.0"
 kotlinx-serialization = "1.6.3"
 
 
@@ -32,6 +32,7 @@ androidx-lifecycle-runtimeCompose = { module = "org.jetbrains.androidx.lifecycle
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
 firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
 gitlive-firebase-firestore = { module = "dev.gitlive:firebase-firestore", version.ref = "gitLive" }
+gitlive-firebase-functions = { module = "dev.gitlive:firebase-functions", version.ref = "gitLive" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
 [plugins]
