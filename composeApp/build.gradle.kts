@@ -37,6 +37,10 @@ kotlin {
             implementation(compose.preview)
             implementation(libs.androidx.activity.compose)
             implementation(project.dependencies.platform(libs.firebase.bom))
+
+            implementation(libs.androidx.credentials)
+            implementation(libs.androidx.credentials.play.services.auth)
+            implementation(libs.googleid)
         }
         commonMain.dependencies {
             implementation(compose.runtime)
@@ -49,6 +53,7 @@ kotlin {
             implementation(libs.androidx.lifecycle.runtimeCompose)
             implementation(libs.gitlive.firebase.firestore)
             implementation(libs.gitlive.firebase.functions)
+            implementation(libs.gitlive.firebase.auth)
             implementation(libs.kotlinx.serialization.json)
         }
         commonTest.dependencies {

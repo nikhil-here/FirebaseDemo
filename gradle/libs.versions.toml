@@ -16,6 +16,8 @@ firebaseBom = "33.1.1"
 googleServices = "4.4.3"
 gitLive = "2.1.0"
 kotlinx-serialization = "1.6.3"
+googleid = "1.1.1"
+credentials = "1.5.0"
 
 
 [libraries]
@@ -33,6 +35,10 @@ firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "fir
 firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
 gitlive-firebase-firestore = { module = "dev.gitlive:firebase-firestore", version.ref = "gitLive" }
 gitlive-firebase-functions = { module = "dev.gitlive:firebase-functions", version.ref = "gitLive" }
+gitlive-firebase-auth = { module = "dev.gitlive:firebase-auth", version.ref = "gitLive" }
+googleid = { module = "com.google.android.libraries.identity.googleid:googleid", version.ref = "googleid" }
+androidx-credentials = { module = "androidx.credentials:credentials", version.ref = "credentials" }
+androidx-credentials-play-services-auth = { module = "androidx.credentials:credentials-play-services-auth", version.ref = "credentials" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
 [plugins]
